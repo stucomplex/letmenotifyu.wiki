@@ -1,5 +1,15 @@
 # Welcome to the letmenotifyu wiki!
 
+## Goals
+
+I started this project as a way for me to improve my programming skills mainly in:
+
+* Python3.
+* Database design.
+* creating a GUI with GTK+3.
+* Version control.
+* Maintaining a long term project.
+
 ## Adding new tv shows
 `File --> Add`
 
@@ -25,6 +35,16 @@ In the releaed movies section, click on the movie icon, this will bring up a men
 
 ![movie watch list](https://github.com/stucomplex/letmenotifyu/blob/master/screenshots/movie-queue.png)
 
+## Configurations
+
+There is a small configuration menu which allows you to
+* change location of directories.
+* Set intervals such as how often should tv shows should be checked for updates.
+* Configure movie download quality
+
+## Usage with a Torrent client
+
+This application will automatically download the torrent files of the various episodes and movies, so if you add this application with a torrent client, downloads will occur automatically
 
 ## Other screenshots
 
